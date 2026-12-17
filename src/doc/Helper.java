@@ -19,5 +19,5 @@ public class Helper {
 
        return contadorVocales;
    }
-    //public static
+    public static
 }
